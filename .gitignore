@@ -1,37 +1,29 @@
-# Compiled source #
-###################
-*.com
-*.class
-*.dll
-*.exe
-*.o
-*.so
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 
-# Packages #
-############
-# it's better to unpack these files and commit the raw source
-# git has its own built in compression methods
-*.7z
-*.dmg
-*.gz
-*.iso
-*.jar
-*.rar
-*.tar
-*.zip
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Logs and databases #
-######################
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and local databases
 *.log
-*.sql
 *.sqlite
+*.db
 
-# OS generated files #
-######################
+# OS and editor files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
+.vscode/
+.idea/
